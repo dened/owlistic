@@ -10,8 +10,8 @@ environment:
 
 dependencies:
   # Annotation
-  json_annotation: ^4.9.0
-  meta: ^1.16.0
+  json_annotation: ^4.12.0
+  meta: ^1.19.0
 
   # Utility
   args: ^2.6.0
@@ -26,7 +26,7 @@ dependencies:
   l: ^5.0.0
 
   # Database (SQLite)
-  drift: ^2.25.1
+  drift: ^2.35.4
 
 
 dev_dependencies:
@@ -34,11 +34,11 @@ dev_dependencies:
   lints: ^5.1.1
 
   # Testing
-  test: any
-  mockito: ^5.4.4
+  test: 1.33.0
+  mockito: ^5.8.1
 
   # Code generation
-  build_runner: ^2.4.15
-  drift_dev: ^2.25.2
-  json_serializable: ^6.9.5 
-  intl_translation: ^0.20.1
+  build_runner: ^2.16.2
+  drift_dev: ^2.35.3
+  json_serializable: ^6.15.2 
+  intl_translation: ^0.22.1
